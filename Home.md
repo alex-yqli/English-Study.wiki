@@ -12,14 +12,17 @@
 有的动词后面只能接动名词，有的动词则只能接不定式。有的动词既可以接动名词，也可以接不定式。
 
 这些动词只能后接不定式： plan	want	need
+
 	planning to go to
 	want to see
 	need to get
 这些动词只能后接动名词： enjoy keep	think about
+
 	enjoy listening
 	kept playing
 	thinking about going
 这些动词可后接动名词或不定式：like	love	begin
+
 	like going to
 	like to go to
 	love eating
@@ -29,6 +32,7 @@
 
 ### 2、表达能力
 使用单词 can 搭配动词描述能力。
+
 	John can drive.
 
 Can 有两种否定形式：can't 和 cannot，它们意思相同。
@@ -36,32 +40,39 @@ Can 有两种否定形式：can't 和 cannot，它们意思相同。
 Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的发音。注意 Can 说得很快。
 
 短语 know how to 表示你具有做某事的知识或能力
+
 	I know how to drive.
 
 你也可以使用短语 good at 和 bad at 描述能力程度。这些短语常常与 really、very 和 pretty 等副词搭配使用。
+
 	Carol is really good at chess.
 	James is pretty bad at computer games.
 
 语言点：单词 pretty 有两层意思，它既表示某人外表迷人，做副词使用时，则修饰强调后接的形容词。
 
 你可以使用短语 terrible at 描述非常差的能力。
+
 	I'm terrible at driving.
 
 ### 3、询问和谈选择
 使用类似这样的问题向他人询问他们想做的事情和可以从事的活动：
+
 	What do you want to do?
 	What are we going to do tonight?
 	What's going on?
 
 使用短语 there is 和 there are 搭配 and 来列举演出活动。
+
 	There's a new movie at the theater and a lecture at the university.
 	There are some great movies and plays going on this week.
 
 使用 can 和 could 介绍可能的活动，搭配 or 来提出不同的选择。
+
 	We can go to the lecture or the movie.
 	You could go swimming or you could go hiking.
 
 使用 what else 搭配问题来询问更多选择。
+
 	What else is there to do?
 	What else is going on?
 
@@ -80,7 +91,9 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	in China in 2005
 	on Main Street	on Monday	on April 17th
 	at 465 Pine Street	at 5 p.m	 at the auditorium
+
 使用 in 搭配 morning、afternoon 和 evening。使用 at 搭配 night、midnight 和 noon。
+
 	In the morning
 	At night
 
@@ -97,19 +110,24 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 下为关键词的一些分类：
 
 #### 演出名称：
+
 	concert, picnic, lecture, play, musical
 
 #### 演出地点：
+
 	auditorium, theater, aquarium, concert hall
 
 #### 时间和日期：
+
 	on February 6, in the evening, at 5 o'clock
 
 #### 地点：
+
 	at Martina's restaurant, in Central Park, on 5th Street
 
 #### 这里还有一些其他可能的关键词：
-	admission	入场费
+
+	admission 入场费
 	perform	表演
 	start 	开始
 	ticket	票
@@ -126,6 +144,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 
 #### 有关演出的形容词
 许多可以用来描述演出的形容词都以 -ing 结尾，从动词变化而来。比如，形容词 relaxing 来自动词 relax。
+
 	interesting	有趣的           
 	boring 	无聊的
 	relaxing	轻松的
@@ -172,6 +191,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	因为它美极了！
 
 ### 电影类型：
+
 	comedy		喜剧
 	horror		惊悚
 	classic		经典作品
@@ -274,8 +294,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 
 ### 人的外型描述
 
-在描述人的身体时，我们通常会谈到身高和体重。需要注意的是，说人 fat 或者 overweight 往往被视为不礼貌的。不过在对人进行描述时，overweight 一词不礼貌的程度稍轻。
- 
+在描述人的身体时，我们通常会谈到身高和体重。需要注意的是，说人 fat 或者 overweight 往往被视为不礼貌的。不过在对人进行描述时，overweight 一词不礼貌的程度稍轻。 
 
 	tall	高
 	medium height	中等高度
@@ -294,6 +313,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	He has big ears. 	他长着一对大耳朵。
 
 当描述一个人的头发时，我们通常谈论长度，发型以及颜色。一个人秃顶我们就描述成 bald. 这里有一些有用的形容词：
+
 	long 	长发
 	medium length	中长发
 	short	短发
@@ -303,6 +323,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	bald	秃顶
  	 	 
 在描述人的头发时，我们通常使用动词 have。但是，如果某人是 bald，我们就会使用动词 be。
+
 	She has long, straight, brown hair.	她拥有一头棕色的长长的直发。
 	My father is bald.	我父亲是秃顶。
 	He has a nice smile.	他拥有迷人的笑容。
@@ -378,6 +399,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	cousin	堂表兄弟姐妹
 
 使用 friend 以区分哪些是您熟悉并喜爱的人。使用 girlfriend 来确定与一位女性的恋爱关系，使用 boyfriend 确定与一位男性的恋爱关系。
+
 	Is he your friend?	他是您的朋友?
 	I'm meeting my girlfriend tonight.	我今晚要去见我的女朋友。
 	He's my boyfriend.	他是我的男朋友。
@@ -387,6 +409,7 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 	James and I are business partners.	James和我是商业伙伴。
 
 您也可以用这些词来确定工作关系：
+
 	boss	上司
 	colleague	同事
 
@@ -649,12 +672,14 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 ###　动词过去时
  
 许多动词过去时只用在动词词尾添加 -ed 即可。 
+
 	walk - walked
 	clean - cleaned                                                        
  	 
 不规则动词 
  
 但是，一些最常用的动词都是不规则的，也就是说它们的过去形式不以 -ed 结尾。它们有多种不同的形成方式。 
+
 	have - had
 	make - made
 	eat - ate
@@ -663,17 +688,20 @@ Can 在句中通常不重读，Can't 通常重读。聆听句中两个单词的�
 
 ### be 动词 
  
-	be 动词有两种过去时形式：was 和 were。代词 he、she、it 和 I 使用 was，you、we 和 they 使用 were。 
+be 动词有两种过去时形式：was 和 were。代词 he、she、it 和 I 使用 was，you、we 和 they 使用 were。 
+
 	He was tired yesterday.		 他昨天很累。
 	They were happy in Paris.	 	他们以前在巴黎过得很开心。
  
 否定式
  
 使用 did + not 来组成动词过去时否定式。主要动词保持原形。 
+
 	They did not like London.     	 	他们以前不喜欢伦敦。
 	We did not meet John yesterday.    	 	我们昨天没有碰到 John。
  
 在英语口语中，短语 did + not 通常缩写为 didn't。 
+
 	They didn't like London.	 	他们以前不喜欢伦敦。
 	We didn't meet John yesterday.         	 	我们昨天没有碰到 John。
 
@@ -685,16 +713,19 @@ be 动词的过去时否定式为 was not 和 were not，对应的缩写形式�
 ### 过去时疑问句
  	 	 	 
 在句首使用单词 did 来形成过去时疑问句。did 后使用主要动词的原形。不得在动词词尾后加 s。
+
 	Did he go to Shanghai?        	 	他去上海了吗？
 	Did they eat dinner?                 	 	他们吃了吗？
  
 要使用 be 动词组成过去时疑问句，请将 was 或 were 置于问句之首。  
+
 	陈述句：  He was happy.	 	他以前很开心。
 	疑问句：  Was he happy?             	 	他以前很开心吗？
 
 ### 过去时间的表达
  
 使用下列表达来谈论过去的事情。 
+
 	 'Yesterday'	                        
 	I visited Carol yesterday.	我昨天拜访了 Carol。
 	 	 
@@ -702,9 +733,11 @@ be 动词的过去时否定式为 was not 和 were not，对应的缩写形式�
 	Jack and Nancy got back from Mexico the day before yesterday.	Jack 和 Nancy 前天从墨西哥回来了。
  
 数字 + 时间单词 + ago
+
 	We went to that new restaurant two days ago.	我们两天前去了那家新餐馆。
  
 last + 时间单词
+
 	I worked at a supermarket last year.	我去年在一家超市上班。
 
 
@@ -712,8 +745,7 @@ last + 时间单词
  
 开放式问题是指答案不止一个的问题。比如，How was Paris? 有多种可能的回答。
  
-	How was Paris?	巴黎怎么样？
-	 
+	How was Paris?	巴黎怎么样？	 
 	It was great!	太棒了！
 	It was terrible.	很差。
 	We loved it.	我们很喜欢。
@@ -721,8 +753,7 @@ last + 时间单词
  
 封闭式问题则只有肯定和否定两种回答：yes 或 no。
  
-	Did you go to Paris?	你去过巴黎吗？
-	 
+	Did you go to Paris?	你去过巴黎吗？	 
 	Yes, I did.	是的，我去过。  
 	No, I didn't.	没，我没去过。
 
@@ -805,7 +836,6 @@ last + 时间单词
 	What's happening?	在忙什么呢？
 	What's going on? 	发生什么事了？
 	How was your weekend?	你周末过得怎么样？
-
 
 #### 特定问题
  
@@ -896,10 +926,9 @@ steal 是不规则动词，过去式形式是 stole。
  
 有些代词并不指代某个已知的名词，它们就是不定代词，包括以下三个单词。
  
-	somewhere
-	某处                                                            
+	somewhere 某处                                                            
 	someone	某人
-	something	某事   
+	something 某事   
  
 使用 somewhere 谈论不确定的地点。
  
@@ -923,12 +952,12 @@ steal 是不规则动词，过去式形式是 stole。
 	如果你描述的事情在另一件事情一天之后发生，使用短语 the next day。
 	 
 	They stole 15 computers on Friday night. The next day, the police came.
-	 	他们周五晚上偷了 15 台电脑，第二天来了警察。
+	 他们周五晚上偷了 15 台电脑，第二天来了警察。
 	 
 	要表示一件事情在某事多久之后发生，使用数字 + 时间单词 + later。
 	 
 	There was a theft on Friday night. Three days later, we hired a security guard.
-	 	周五晚上发生了盗窃。三天后，我们聘请了一名保安。
+	 周五晚上发生了盗窃。三天后，我们聘请了一名保安。
 
 	向他人讲述某件发生的事情，你也可以使用本课中之前学到的时间表达。
 	 
@@ -963,6 +992,7 @@ steal 是不规则动词，过去式形式是 stole。
 ## Part 4:
 
 远足动词：
+
 	campfire
 	boots
 	deer
@@ -1560,6 +1590,7 @@ Graduate 也可用作名词，意思是刚刚大学毕业的毕业生。
 ## Part 1
 
 ### 地理位置
+
 	coast
 	ocean
 	hills
@@ -1626,6 +1657,7 @@ Graduate 也可用作名词，意思是刚刚大学毕业的毕业生。
 ## Part 2
 
 ### 度假活动
+
 	going to the beach
 	horseback riding
 	visiting family
@@ -1733,25 +1765,31 @@ Graduate 也可用作名词，意思是刚刚大学毕业的毕业生。
 #### 'Try'
  
 当动词 try 后接不定式 （to + 动词） 时，例如 to buy，表示试图做某事。
+
 	I can't go to the mall. Maybe I'll try to buy something online.          	（我不能去商场。也许我会试着网上购物。）
 	 	 	 
 当动词 try 后接动名词时 （动词 + -ing），例如 swimming，表示第一次做某事，或尝试做不同的事情。
+
 	I don't like biking. Maybe I'll try swimming on my vacation.	（我不喜欢骑自行车。也许假期我会试着游游泳。）
 
 #### 'Remember'
  
 当动词 remember 后接不定式时，例如 to call，表示记得去履行一项职责或任务。
+
 	I always remember to call my mother on Sunday.	我星期天总是记得打电话给我母亲。
 	 	 	 
 当动词 remember 后接动名词时，例如 calling，表示记得过去做过某事。
+
 	I remember calling the neighbors.	（我记得给邻居打电话了。）
  	 	 
 #### 'Stop'
  
 当动词 stop 后接不定式时，如 to eat，表示停止一个动作，开始另一个动作。在本例中，这个人在工作，但停下工作吃东西。
+
 	I stopped to eat when I got hungry. 	当我饿的时候，我停下来去吃了点东西。
 	 	 	 
 当动词 stop 后接动名词时，如 eating，表示一个中止的动作。
+
 	I stopped eating when I felt sick.	（我感觉恶心，停止了吃东西。）
 
 
@@ -1762,6 +1800,7 @@ Graduate 也可用作名词，意思是刚刚大学毕业的毕业生。
 请听 going to、have to 和 want to 的省略形式。注意它们书写和发音的不同之处。
  
 #### 'Going to'
+
 	We're going to fly to Hawaii.	我们打算坐飞机去夏威夷。
 	I'm going to call my mom. 	我打算打电话给我妈妈。
 	It's going to rain. 	要下雨了。
@@ -1769,18 +1808,17 @@ Graduate 也可用作名词，意思是刚刚大学毕业的毕业生。
 	她打算玩电脑游戏。
  
 #### 'Have to'
-I have to go.	我得走了。
-We have to be quick.	我们不得不快点。
-She has to leave.	她不得不离开。
-He has to get up early.
-他不得不早起。
+	I have to go.	我得走了。
+	We have to be quick.	我们不得不快点。
+	She has to leave.	她不得不离开。
+	He has to get up early. 他不得不早起。
 
 #### 'Want to'
-I want to go to bed.	我想上床睡觉。
-Do you want to go to the movies?	你想去看电影吗?
-She wants to eat out.	她想出去吃饭。
-He wants to go home.
-他想回家。
+
+	I want to go to bed.	我想上床睡觉。
+	Do you want to go to the movies?	你想去看电影吗?
+	She wants to eat out.	她想出去吃饭。
+	He wants to go home. 他想回家。
 
 注意，如果主格代词是 he、she 或 it，have to 和 want to 的口语省略形式会改变，但 going to 的省略形式保持不变。
 
@@ -1832,12 +1870,14 @@ He wants to go home.
 写信时使用正确的语体很重要。以下开头和结尾的一些正式和非正式表达。
 
 非正式开头
+
 	Dear Kim,  
 	Hi, Mom!
 	（亲爱的 Kim，）   
 	（嗨，妈妈！）                                                        
 
 非正式结尾
+
 	Love,  
 	Take care.
 	See you soon.
@@ -1846,12 +1886,14 @@ He wants to go home.
 	（再见。）
 
 正式开头
+
 	Dear Ms. Tackett,  
 	To whom it may concern:  
 	（亲爱的 Tackett 小姐，）
 	（敬启者：）
 
 正式结尾
+
 	Sincerely yours,   
 	Best regards,
 	（谨上，）
