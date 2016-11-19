@@ -623,5 +623,7 @@ Sincerely,          
 把您的签名行 - 包括姓名，职务和公司 - 置于最下方：
 
 Giovanni McKean
+
 Vice President, Design
+
 Imagicot
